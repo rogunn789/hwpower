@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Support - CQ GenLink</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .header-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #fff;
+            padding: 15px 20px;
+            border-radius: 8px 8px 0 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        .lang-selector {
+            padding: 8px 12px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            background-color: #fff;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1a73e8;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        p {
+            color: #4a4a4a;
+            margin-bottom: 15px;
+        }
+        .contact-box {
+            background-color: #f0f6ff;
+            border-left: 4px solid #1a73e8;
+            padding: 15px 20px;
+            margin: 25px 0;
+            border-radius: 0 4px 4px 0;
+        }
+        .contact-box a {
+            color: #1a73e8;
+            font-weight: bold;
+            font-size: 1.1em;
+            text-decoration: none;
+        }
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+        .lang-section {
+            display: none;
+        }
+        .lang-section.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-bar">
+        <strong>CQ GenLink App Support</strong>
+        <select class="lang-selector" id="languageSelect" onchange="switchLanguage(this.value)">
+            <option value="en" selected>English</option>
+            <option value="zh-CN">简体中文</option>
+            <option value="zh-TW">繁體中文</option>
+            <option value="es">Español</option>
+            <option value="pt">Português</option>
+            <option value="ru">Русский</option>
+        </select>
+    </div>
+
+    <div class="container">
+
+        <!-- ==================== ENGLISH (en) ==================== -->
+        <div id="lang-en" class="lang-section active">
+            <h1>App Support & Contact</h1>
+            <p>Welcome to the official support page for <strong>CQ GenLink</strong>.</p>
+            <p>If you have any questions about connecting your Bluetooth DC generator, configuring parameters, troubleshooting, or general user feedback, please feel free to reach out to us.</p>
+            
+            <div class="contact-box">
+                <p style="margin-bottom: 5px;"><strong>Customer & Technical Support Email:</strong></p>
+                <p style="margin: 0;"><a href="mailto:2426794487@qq.com">2426794487@qq.com</a></p>
+            </div>
+            
+            <p>We aim to respond to all support inquiries within 24 to 48 business hours.</p>
+        </div>
+
+        <!-- ==================== SIMPLIFIED CHINESE (zh-CN) ==================== -->
+        <div id="lang-zh-CN" class="lang-section">
+            <h1>技术支持与客服</h1>
+            <p>欢迎来到 <strong>CQ GenLink</strong> 官方支持页面。</p>
+            <p>如果您在发电机蓝牙连接、参数设置、故障排查或日常使用中遇到任何问题，欢迎随时通过邮件联系我们。</p>
+            
+            <div class="contact-box">
+                <p style="margin-bottom: 5px;"><strong>客服与技术支持邮箱：</strong></p>
+                <p style="margin: 0;"><a href="mailto:2426794487@qq.com">2426794487@qq.com</a></p>
+            </div>
+            
+            <p>我们将在收到邮件后的 24 至 48 小时内为您回复。</p>
+        </div>
+
+        <!-- ==================== TRADITIONAL CHINESE (zh-TW) ==================== -->
+        <div id="lang-zh-TW" class="lang-section">
+            <h1>技術支援與客服</h1>
+            <p>歡迎來到 <strong>CQ GenLink</strong> 官方支援頁面。</p>
+            <p>如果您在發電機藍芽連線、參數設定、故障排除或日常使用中遇到任何問題，歡迎隨時透過電子郵件與我們聯絡。</p>
+            
+            <div class="contact-box">
+                <p style="margin-bottom: 5px;"><strong>客服與技術支援信箱：</strong></p>
+                <p style="margin: 0;"><a href="mailto:2426794487@qq.com">2426794487@qq.com</a></p>
+            </div>
+            
+            <p>我們將在收到信件後的 24 至 48 小時內為您回覆。</p>
+        </div>
+
+        <!-- ==================== SPANISH (es) ==================== -->
+        <div id="lang-es" class="lang-section">
+            <h1>Soporte de la Aplicación</h1>
+            <p>Bienvenido a la página oficial de soporte para <strong>CQ GenLink</strong>.</p>
+            <p>Si tiene alguna pregunta sobre la conectividad Bluetooth, configuración de parámetros, solución de problemas o asistencia técnica, contáctenos por correo electrónico.</p>
+            
+            <div class="contact-box">
+                <p style="margin-bottom: 5px;"><strong>Correo electrónico de soporte:</strong></p>
+                <p style="margin: 0;"><a href="mailto:2426794487@qq.com">2426794487@qq.com</a></p>
+            </div>
+            
+            <p>Respondemos a todas las consultas en un plazo de 24 a 48 horas laborables.</p>
+        </div>
+
+        <!-- ==================== PORTUGUESE (pt) ==================== -->
+        <div id="lang-pt" class="lang-section">
+            <h1>Suporte do Aplicativo</h1>
+            <p>Bem-vindo à página oficial de suporte do <strong>CQ GenLink</strong>.</p>
+            <p>Se você tiver dúvidas sobre conectividade Bluetooth, configuração de parâmetros ou solução de problemas com seu gerador, entre em contato conosco.</p>
+            
+            <div class="contact-box">
+                <p style="margin-bottom: 5px;"><strong>E-mail de suporte técnico:</strong></p>
+                <p style="margin: 0;"><a href="mailto:2426794487@qq.com">2426794487@qq.com</a></p>
+            </div>
+            
+            <p>Respondemos a todas as solicitações em até 24 a 48 horas úteis.</p>
+        </div>
+
+        <!-- ==================== RUSSIAN (ru) ==================== -->
+        <div id="lang-ru" class="lang-section">
+            <h1>Служба поддержки</h1>
+            <p>Добро пожаловать на страницу поддержки приложения <strong>CQ GenLink</strong>.</p>
+            <p>Если у вас возникли вопросы по поводу Bluetooth-подключения, настройки параметров или требуется техническая помощь, свяжитесь с нами по электронной почте.</p>
+            
+            <div class="contact-box">
+                <p style="margin-bottom: 5px;"><strong>Электронная почта службы поддержки:</strong></p>
+                <p style="margin: 0;"><a href="mailto:2426794487@qq.com">2426794487@qq.com</a></p>
+            </div>
+            
+            <p>Мы стараемся отвечать на все запросы в течение 24–48 рабочих часов.</p>
+        </div>
+
+    </div>
+
+    <script>
+        function switchLanguage(lang) {
+            const sections = document.querySelectorAll('.lang-section');
+            sections.forEach(sec => sec.classList.remove('active'));
+
+            const targetSection = document.getElementById('lang-' + lang);
+            if (targetSection) {
+                targetSection.classList.add('active');
+            }
+
+            localStorage.setItem('preferred_language', lang);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedLang = localStorage.getItem('preferred_language') || 'en';
+            const selectEl = document.getElementById('languageSelect');
+            if (selectEl) {
+                selectEl.value = savedLang;
+                switchLanguage(savedLang);
+            }
+        });
+    </script>
+</body>
+</html>
